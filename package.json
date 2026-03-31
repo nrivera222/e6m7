@@ -1,0 +1,15 @@
+{
+  "name": "e6-m7-relaciones-blog",
+  "version": "1.0.0",
+  "description": "Ejercicio E6-M7 - Relaciones One-to-Many con Sequelize",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.37.0",
+    "pg": "^8.11.0",
+    "pg-hstore": "^2.3.4",
+    "dotenv": "^16.3.1"
+  }
+}
